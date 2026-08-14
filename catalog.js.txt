@@ -1,0 +1,18 @@
+<script src="js/catalog.js"></script>
+
+window.OFFICIAL_CATALOG_INDEX = [
+  // 🔬 Serialized Tools (Standard 1 Unit Qty)
+  { name: "Fluke DSX-5000 CableAnalyzer Certifier", category: "Testing Instruments", type: "Asset", uom: "unit", info: "Level IIIe Accuracy Loop Test" },
+  
+  // 🔌 Cable Infrastructure (Measured in Meters or Drums)
+  { name: "MEGAnet Cs Solid U/FTP CAT6A Pure Copper Cable", category: "Copper Solutions Products", type: "Consumable", uom: "meters", info: "Solid Copper 23 AWG Pure conductor" },
+  { name: "LIGHTspeed 4-Core SingleMode Drop Fibre Cable", category: "Fibre Splicing & Inspection", type: "Consumable", uom: "meters", info: "G.657.A2 Bend-Insensitive glass profile" },
+  
+  // 🛠️ Straps & Fasteners (Measured in Rolls or Meters)
+  { name: "Hook-and-Loop Velcro Strap Roll (20mm)", category: "Consumables", type: "Consumable", uom: "rolls", info: "Black double-sided cable management wrap" },
+  { name: "Stainless Steel Pole Tension Strapping Band", category: "Containment & Framing", type: "Consumable", uom: "meters", info: "Overhead FTTx drop wire support band" },
+  
+  // 📦 Bulk Consumables (Measured in Pieces or Boxes)
+  { name: "3M Scotchlok UY2 Connectors Box", category: "Consumables", type: "Consumable", uom: "boxes", info: "Gel-filled moisture resistant splice" },
+  { name: "WIREspeed Shielded RJ45 Cat6A Plugs", category: "Copper Solutions Products", type: "Consumable", uom: "pieces", info: "Three-piece staggered load bar design" }
+];

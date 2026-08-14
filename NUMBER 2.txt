@@ -1,0 +1,13 @@
+<div class="field" style="position:relative;">
+  <label for="newStockName">Item Model Name</label>
+  <!-- Active Search Input Target -->
+  <input id="newStockName" type="text" placeholder="Type model... (e.g. Fluke, Crimp, Panel)" autocomplete="off">
+  
+  <!-- Dynamic Real-Time Predictive Dropdown Popup Grid Box Container -->
+  <div id="predictiveDropdownOverlay" style="display:none; position:absolute; left:0; right:0; top:100%; background:#fff; border:1px solid var(--navy); border-radius:8px; max-height:220px; overflow-y:auto; z-index:90; box-shadow:0 6px 16px rgba(0,0,0,0.15);"></div>
+</div>
+
+<div class="field">
+  <label for="newStockType">Asset Tracking Class Allocation</label>
+  <input id="newStockType" type="text" readonly style="background:#F1F5F9; color:var(--ink-soft); font-weight:700;" placeholder="Auto-detected class profile">
+</div>
